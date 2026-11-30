@@ -13,11 +13,12 @@
   <br>
   <sup>1</sup>Yonsei University &nbsp;&nbsp; <sup>2</sup>GIST &nbsp;&nbsp; <sup>*</sup>Equal contribution
   <br>
-  Under review · 2026
+  arXiv preprint · 2026
 </p>
 
 <p align="center">
   <a href="https://jungyu0413.github.io/ACG/"><strong><code>Project Page</code></strong></a>
+  <a href="https://arxiv.org/abs/2611.37014"><strong><code>arXiv</code></strong></a>
   <a href="https://jungyu0413.github.io/ACG/#video"><strong><code>Video</code></strong></a>
   <a href="#-citation"><strong><code>Citation</code></strong></a>
 </p>
@@ -277,13 +278,13 @@ ACG/
 
 ## 📖 Citation
 
-If you find this code useful, please cite our paper. The entry will be updated when the preprint is available.
+If you find this code useful, please cite our paper:
 
 ```bibtex
 @article{lee2026acg,
   title   = {Attribute-Aware Crowd Generation},
   author  = {Lee, JunGyu and Hwang, Chaemin and Shin, Jisu and Shin, Seunghyun and Jeon, Hae-Gon},
-  journal = {Under review},
+  journal = {arXiv preprint arXiv:2611.37014},
   year    = {2026}
 }
 ```
